@@ -28,6 +28,8 @@ Keskeiset toiminnot ovat tietojen tallennus, muokkaaminen, peruuttaminen ja etsi
 
 # UML-Kaavio
 <a href="https://ibb.co/gRJNTn"><img src="https://thumb.ibb.co/gRJNTn/lopkaavio.jpg" alt="lopkaavio" border="0"></a> <a href="https://ibb.co/bPqDZS">
+
+
 🔖 Sovelluksen keskeiset käsitteet listataan ja luodaan Käsitemalli, jossa esitetään käsitteet ja niiden väliset suhteet; tästä jalostetaan sitten luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet UML:tä käyttäen. Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille PS Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä.
 
 🔖 Työnjako, kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
