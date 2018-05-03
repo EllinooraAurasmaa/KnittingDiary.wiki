@@ -30,8 +30,25 @@ Keskeiset toiminnot ovat tietojen tallennus, muokkaaminen, peruuttaminen ja etsi
 <a href="https://ibb.co/bPqDZS"><img src="https://thumb.ibb.co/bPqDZS/uml_usecase.jpg" alt="uml_usecase" border="0"></a>
 
 
-🔖 Sovelluksen keskeiset käsitteet listataan ja luodaan Käsitemalli, jossa esitetään käsitteet ja niiden väliset suhteet; tästä jalostetaan sitten luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet UML:tä käyttäen. Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille PS Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä.
+# Käsitemalli
+<a href="https://ibb.co/gRJNTn"><img src="https://thumb.ibb.co/gRJNTn/lopkaavio.jpg" alt="lopkaavio" border="0"></a> 
+Klikkaa tarvittaessa kuvaa nähdäksesi se isompana.
 
-🔖 Työnjako, kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
+Työnnimi: Nimi työlle, sisältää käsityön tyypin.
+Käsityön tyyppi: Esimerkiksi pipo, lapaset, sukat...
 
-🔖 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
+Kenelle: Sisältää Eläimet->Eläinlajit, Ihmiset->Ihmisryhmä
+Eläinlaji = Esimerkiksi kissa, koira, hevonen...
+Ihmisryhmä = Nainen, mies, lapsi...
+
+Materiaali: Sisältää Väri, Paksuus -> Mittayksikkö, Merkki
+Väri: Punainen, Sininen, Keltainen...
+Paksuus: 7 Veljestä, Nalle...
+Mittayksikkö: Cm/mm/kg...
+Merkki: Novita, Socki...
+
+Kuvaus:
+Esimerkiksi: Miehen villasukat koko 45 johon neulotut ruskea ulvova susi mustalla taustalla. Hyvin leveä jalka.
+
+# Työaikasuunnitelma
+Työaika suunnitelma poikkesi lopulta huomattavasti ilmenneiden ongelmien takia. 
