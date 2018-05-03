@@ -27,7 +27,7 @@ C#, Local Database, MaterialSkin-paketti.
 Keskeiset toiminnot ovat tietojen tallennus, muokkaaminen, peruuttaminen ja etsiminen. Käyttäjä voi siis lisätä käsityön nimen, kenelle se on tehty, materiaalin ja kuvauksen. Tallentaa kyseiset tiedot järjestelmään ja tarvittaessa muokata niitä. 
 
 # UML-Kaavio
-<a href="https://ibb.co/gRJNTn"><img src="https://thumb.ibb.co/gRJNTn/lopkaavio.jpg" alt="lopkaavio" border="0"></a> <a href="https://ibb.co/bPqDZS">
+<a href="https://ibb.co/bPqDZS"><img src="https://thumb.ibb.co/bPqDZS/uml_usecase.jpg" alt="uml_usecase" border="0"></a>
 
 
 🔖 Sovelluksen keskeiset käsitteet listataan ja luodaan Käsitemalli, jossa esitetään käsitteet ja niiden väliset suhteet; tästä jalostetaan sitten luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet UML:tä käyttäen. Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille PS Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä.
